@@ -1,0 +1,6 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+www.sarikacookeryarts.com	TRUE	/	FALSE	1999999999	ci_session	ab03fab56ab93a830889ad15175b894f6b3b795b
+www.sarikacookeryarts.com	TRUE	/	FALSE	1999999999	PHPSESSID	3e206a3bf883f9188b36811e55399aa0
+quomodosoft.com	TRUE	/	FALSE	1999999999	PHPSESSID	b3ee7711d75f1edfbebf647e3d7cd177
+

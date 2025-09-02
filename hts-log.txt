@@ -1,0 +1,15 @@
+HTTrack3.49-2+htsswf+htsjava launched on Mon, 01 Sep 2025 13:31:15 at https://www.sarikacookeryarts.com/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://www.sarikacookeryarts.com/ -O1 "D:\cookery" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+13:31:46	Warning: 	file not stored in cache due to bogus state (incomplete type with OK (200), size 0): https://www.sarikacookeryarts.com/CaptchaSecurityImages.php?width=100&height=30&characters=5
+13:33:57	Error: 	"Not Found" (404) at link https://www.sarikacookeryarts.com/public/front/css/owl.video.play.png (from https://www.sarikacookeryarts.com/public/front/css/owl.carousell.min.css)
+13:34:47	Error: 	"Not Found" (404) at link https://quomodosoft.com/wp-content/cache/autoptimize/css/autoptimize_b6bbafcdd76c24deacb069a26fc3703c.css (from https://www.sarikacookeryarts.com/public/front/img/owl.video.play.html)
+13:34:47	Error: 	"Not Found" (404) at link https://quomodosoft.com/wp-content/cache/autoptimize/js/autoptimize_e32c2d5059f53abbe3993bae049fba05.js (from https://www.sarikacookeryarts.com/public/front/img/owl.video.play.html)
+
+HTTrack Website Copier/3.49-2 mirror complete in 3 minutes 32 seconds : 366 links scanned, 362 files written (37710116 bytes overall) [37676866 bytes received at 177721 bytes/sec], 816900 bytes transferred using HTTP compression in 5 files, ratio 22%, 11.8 requests per connection
+(3 errors, 1 warnings, 0 messages)
