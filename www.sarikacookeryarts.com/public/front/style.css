@@ -1851,8 +1851,8 @@ a.post-meta-button {
 }
 
 .footer-area-bg {
-  background: rgba(0, 0, 0, 0) url('img/banner-org-5.jpg') no-repeat scroll
-    center center / cover;
+  background: rgba(0, 0, 0, 0) url('img/who.jpeg') no-repeat scroll center
+    center / cover;
 }
 
 .footer-top {
@@ -4106,7 +4106,7 @@ ul.blog-instagram-feed-widget li {
 
 .avvdfrrwe-jkkk img {
   width: 100%;
-  height: 250px;   /* fixed height for uniform look */
+  height: 250px; /* fixed height for uniform look */
   object-fit: cover; /* crop/fit images without distortion */
   border: 1px solid #ddd;
   border-radius: 4px;
