@@ -4104,6 +4104,14 @@ ul.blog-instagram-feed-widget li {
   padding-top: 10px;
 }
 
+.avvdfrrwe-jkkk img {
+  width: 100%;
+  height: 250px;   /* fixed height for uniform look */
+  object-fit: cover; /* crop/fit images without distortion */
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
 .asdwreeesdew-ggrt h2 {
   text-align: center;
 
